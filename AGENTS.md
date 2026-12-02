@@ -13,3 +13,6 @@ The only goal is OpenEmu visual and functional parity on Linux. Reject unrelated
 
 ## Deliverables
 Create reference inventory, dependency/license matrix, architecture decision records, screen-by-screen parity ledger, reproducible screenshot harness and functional tests before expanding implementation. Use Git commits and reviewable PRs. Keep all work tied to a named OpenEmu reference feature. No independent driver, benchmarking, preservation or launcher projects unless strictly necessary for parity.
+
+## Required dispatch documents
+Read [team operating model](docs/AGENT_TEAM.md), [roadmap](docs/ROADMAP.md), [parity protocol](docs/PARITY_PROTOCOL.md), and [initial task queue](docs/TASKS.md) before dispatching work. Start R001 and Q001, then L001. Planning and reference acquisition precede production code. Where subagents are unavailable, perform role assignments sequentially and preserve independent review artifacts.
