@@ -22,3 +22,6 @@ Read [architecture review](docs/ARCHITECTURE_REVIEW.md), [feature parity invento
 
 ## Specialist workforce
 Read [engineering workforce](docs/ENGINEERING_WORKFORCE.md) for the 22 specialist role cards, parent-role mapping and dispatch waves. Existing task IDs and phase gates remain authoritative.
+
+## Build execution
+For implementation sessions follow [Codex build directive](docs/CODEX_BUILD.md), beginning at the first unaccepted gate. Preserve P1/P2 prerequisites and record actual command evidence.
