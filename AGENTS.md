@@ -19,3 +19,6 @@ Read [team operating model](docs/AGENT_TEAM.md), [roadmap](docs/ROADMAP.md), [pa
 
 ## Preliminary architecture review inputs
 Read [architecture review](docs/ARCHITECTURE_REVIEW.md), [feature parity inventory](docs/FEATURE_PARITY.md), and [error handling requirements](docs/ERROR_HANDLING.md). These are provisional requirements, not validated upstream source decomposition. ARCH owns ADRs; REF must pin and verify source-level mappings; QA owns fault-injection and regression evidence. All implementation tickets must name feature IDs, applicable error codes, recovery invariants and acceptance tests. Do not bypass P1/P2 gates.
+
+## Specialist workforce
+Read [engineering workforce](docs/ENGINEERING_WORKFORCE.md) for the 22 specialist role cards, parent-role mapping and dispatch waves. Existing task IDs and phase gates remain authoritative.
