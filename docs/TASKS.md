@@ -21,3 +21,10 @@ All tasks queued at plan creation; no reference captures or implementation verif
 | P001 | REL | Arch package and CI plan | A002 | reproducible build/install procedure |
  
 Lead starts R001 and Q001; L001 begins once upstream revision is known. Hold production implementation until P2 gate. Expand tickets only from reference inventory. Every task must identify branch, owned paths and test evidence before review.
+
+## W01 evidence update — 2026-12-02
+- R001: REVIEW — [pinned reference inventory](REFERENCE_INVENTORY.md), full SHA and complete recursive tree inspected. Independent acceptance pending.
+- Q001: REVIEW — [fixture contract](FIXTURE_CONTRACT.md), synthetic example only. Independent acceptance pending.
+- R002/R003/L001: READY for preparatory source review; lead confirms R001 before formal acceptance.
+- R004: BLOCKED pending rights clearance, macOS capture access and R003. No captures obtained in this session.
+- P2 and production coding remain gated. Next pass: source-body/framework decomposition and license ledger.
