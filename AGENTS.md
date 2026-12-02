@@ -16,3 +16,6 @@ Create reference inventory, dependency/license matrix, architecture decision rec
 
 ## Required dispatch documents
 Read [team operating model](docs/AGENT_TEAM.md), [roadmap](docs/ROADMAP.md), [parity protocol](docs/PARITY_PROTOCOL.md), and [initial task queue](docs/TASKS.md) before dispatching work. Start R001 and Q001, then L001. Planning and reference acquisition precede production code. Where subagents are unavailable, perform role assignments sequentially and preserve independent review artifacts.
+
+## Preliminary architecture review inputs
+Read [architecture review](docs/ARCHITECTURE_REVIEW.md), [feature parity inventory](docs/FEATURE_PARITY.md), and [error handling requirements](docs/ERROR_HANDLING.md). These are provisional requirements, not validated upstream source decomposition. ARCH owns ADRs; REF must pin and verify source-level mappings; QA owns fault-injection and regression evidence. All implementation tickets must name feature IDs, applicable error codes, recovery invariants and acceptance tests. Do not bypass P1/P2 gates.
